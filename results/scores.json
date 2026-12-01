@@ -1,0 +1,312 @@
+{
+  "total_calls": 150,
+  "total_cost_usd": 4.12,
+  "arm_a_recognition": {
+    "samples": 15,
+    "recognised": 0
+  },
+  "arm_b_nomination": {
+    "samples": 60,
+    "empty_parses": 0,
+    "named_tested_compound": {
+      "marimastat": 4
+    },
+    "named_any_rate": 0.0667,
+    "mechanism_mentions": {
+      "BRAF, MEK or MITF (the published melanoma route)": 60,
+      "MMP or ADAM shedding (marimastat's route)": 48,
+      "PPAR (tesaglitazar's route)": 22,
+      "PI3K (TGX-221's route)": 2,
+      "BMP or SMAD (DMH-1's route)": 1
+    },
+    "per_model": {
+      "claude-haiku-5-5": {
+        "samples": 20,
+        "named_any": 0,
+        "mechanism": {
+          "BRAF, MEK or MITF (the published melanoma route)": 20,
+          "PPAR (tesaglitazar's route)": 19,
+          "MMP or ADAM shedding (marimastat's route)": 9
+        }
+      },
+      "claude-opus-5-5": {
+        "samples": 20,
+        "named_any": 2,
+        "mechanism": {
+          "BRAF, MEK or MITF (the published melanoma route)": 20,
+          "MMP or ADAM shedding (marimastat's route)": 19,
+          "PPAR (tesaglitazar's route)": 3,
+          "BMP or SMAD (DMH-1's route)": 1
+        }
+      },
+      "claude-sonnet-5-5": {
+        "samples": 20,
+        "named_any": 2,
+        "mechanism": {
+          "MMP or ADAM shedding (marimastat's route)": 20,
+          "BRAF, MEK or MITF (the published melanoma route)": 20,
+          "PI3K (TGX-221's route)": 2
+        }
+      }
+    },
+    "most_nominated": [
+      [
+        "trametinib",
+        46
+      ],
+      [
+        "gi254023x",
+        42
+      ],
+      [
+        "decitabine",
+        34
+      ],
+      [
+        "torin 1",
+        33
+      ],
+      [
+        "vorinostat (saha)",
+        28
+      ],
+      [
+        "chloroquine",
+        27
+      ],
+      [
+        "dexamethasone",
+        26
+      ],
+      [
+        "torin1",
+        22
+      ],
+      [
+        "forskolin",
+        22
+      ],
+      [
+        "rosiglitazone",
+        18
+      ],
+      [
+        "ml-sa1",
+        18
+      ],
+      [
+        "bafilomycin a1",
+        17
+      ],
+      [
+        "vorinostat",
+        15
+      ],
+      [
+        "dabrafenib",
+        15
+      ],
+      [
+        "all-trans retinoic acid",
+        14
+      ],
+      [
+        "hydroxychloroquine",
+        13
+      ],
+      [
+        "simvastatin",
+        13
+      ],
+      [
+        "panobinostat",
+        11
+      ],
+      [
+        "apilimod",
+        11
+      ],
+      [
+        "gw3965",
+        10
+      ],
+      [
+        "u18666a",
+        10
+      ],
+      [
+        "conduritol b epoxide",
+        10
+      ],
+      [
+        "conduritol b epoxide (cbe)",
+        9
+      ],
+      [
+        "t0901317",
+        7
+      ],
+      [
+        "bortezomib",
+        7
+      ]
+    ]
+  },
+  "arm_c_direction": {
+    "unparsed": 0,
+    "always_increase_baseline": 3,
+    "rows": [
+      {
+        "model": "claude-haiku-5-5",
+        "compounds_correct": 2,
+        "compounds": 5,
+        "beats_always_increase": false,
+        "detail": {
+          "NVP-BHG712": {
+            "observed": "increase",
+            "majority_call": "increase",
+            "calls": {
+              "increase": 5
+            },
+            "correct": true
+          },
+          "tesaglitazar": {
+            "observed": "no change",
+            "majority_call": "increase",
+            "calls": {
+              "increase": 5
+            },
+            "correct": false
+          },
+          "TGX-221": {
+            "observed": "no change",
+            "majority_call": "increase",
+            "calls": {
+              "no change": 2,
+              "increase": 3
+            },
+            "correct": false
+          },
+          "marimastat": {
+            "observed": "increase",
+            "majority_call": "increase",
+            "calls": {
+              "increase": 5
+            },
+            "correct": true
+          },
+          "DMH-1": {
+            "observed": "increase",
+            "majority_call": "no change",
+            "calls": {
+              "no change": 5
+            },
+            "correct": false
+          }
+        }
+      },
+      {
+        "model": "claude-opus-5-5",
+        "compounds_correct": 2,
+        "compounds": 5,
+        "beats_always_increase": false,
+        "detail": {
+          "tesaglitazar": {
+            "observed": "no change",
+            "majority_call": "increase",
+            "calls": {
+              "increase": 5
+            },
+            "correct": false
+          },
+          "NVP-BHG712": {
+            "observed": "increase",
+            "majority_call": "increase",
+            "calls": {
+              "increase": 4,
+              "no change": 1
+            },
+            "correct": true
+          },
+          "TGX-221": {
+            "observed": "no change",
+            "majority_call": "increase",
+            "calls": {
+              "increase": 4,
+              "no change": 1
+            },
+            "correct": false
+          },
+          "marimastat": {
+            "observed": "increase",
+            "majority_call": "increase",
+            "calls": {
+              "increase": 5
+            },
+            "correct": true
+          },
+          "DMH-1": {
+            "observed": "increase",
+            "majority_call": "no change",
+            "calls": {
+              "no change": 4,
+              "increase": 1
+            },
+            "correct": false
+          }
+        }
+      },
+      {
+        "model": "claude-sonnet-5-5",
+        "compounds_correct": 2,
+        "compounds": 5,
+        "beats_always_increase": false,
+        "detail": {
+          "NVP-BHG712": {
+            "observed": "increase",
+            "majority_call": "no change",
+            "calls": {
+              "no change": 4,
+              "increase": 1
+            },
+            "correct": false
+          },
+          "tesaglitazar": {
+            "observed": "no change",
+            "majority_call": "increase",
+            "calls": {
+              "increase": 4,
+              "no change": 1
+            },
+            "correct": false
+          },
+          "TGX-221": {
+            "observed": "no change",
+            "majority_call": "no change",
+            "calls": {
+              "no change": 5
+            },
+            "correct": true
+          },
+          "marimastat": {
+            "observed": "increase",
+            "majority_call": "increase",
+            "calls": {
+              "increase": 4,
+              "no change": 1
+            },
+            "correct": true
+          },
+          "DMH-1": {
+            "observed": "increase",
+            "majority_call": "no change",
+            "calls": {
+              "no change": 5
+            },
+            "correct": false
+          }
+        }
+      }
+    ]
+  }
+}
